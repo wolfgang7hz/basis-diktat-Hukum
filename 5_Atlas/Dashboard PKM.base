@@ -1,0 +1,54 @@
+formulas:
+  umur_hari: (now() - file.ctime).days.floor()
+properties:
+  formula.umur_hari:
+    displayName: Umur (hari)
+views:
+  - type: table
+    name: Inbox Fleeting
+    filters:
+      and:
+        - file.inFolder("1_Fleeting Notes")
+        - file.ext == "md"
+    order:
+      - file.name
+      - file.folder
+      - formula.umur_hari
+    sort:
+      - property: file.ctime
+        direction: ASC
+  - type: table
+    name: Literature belum diproses
+    filters:
+      and:
+        - file.inFolder("2_Literature Notes")
+        - status != "done"
+    order:
+      - file.name
+      - status
+      - course
+      - semester
+  - type: table
+    name: Permanent Notes terbaru
+    filters:
+      and:
+        - file.inFolder("3_Permanent Notes")
+    order:
+      - file.name
+      - moc
+      - status
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC
+  - type: table
+    name: Proyek aktif
+    filters:
+      and:
+        - file.inFolder("6_Project Notes")
+        - status != "done"
+    order:
+      - file.name
+      - status
+      - priority
+      - deadline

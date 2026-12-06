@@ -1,0 +1,11 @@
+# Tidak ikut ke GitHub (repo publik)
+.obsidian/
+.trash/
+.tmp.drivedownload/
+.tmp.driveupload/
+6_Project Notes/
+99_Archive/
+99_Templates/
+Braindump.canvas
+desktop.ini
+Thumbs.db

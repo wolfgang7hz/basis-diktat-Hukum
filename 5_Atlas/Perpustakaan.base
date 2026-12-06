@@ -1,0 +1,39 @@
+filters:
+  or:
+    - file.inFolder("2_Literature Notes")
+    - and:
+        - file.inFolder("4_References")
+        - file.ext == "pdf"
+formulas:
+  jenis: if(file.ext == "pdf", file.folder.split("/").slice(-1)[0], "Catatan")
+properties:
+  formula.jenis:
+    displayName: Jenis
+  note.status:
+    displayName: Status
+  note.course:
+    displayName: Mata Kuliah
+views:
+  - type: cards
+    name: Literature Notes
+    filters:
+      and:
+        - file.ext == "md"
+    order:
+      - file.name
+      - course
+    sort:
+      - property: file.mtime
+        direction: DESC
+  - type: table
+    name: Referensi PDF
+    filters:
+      and:
+        - file.ext == "pdf"
+    groupBy:
+      property: formula.jenis
+      direction: ASC
+    order:
+      - file.name
+      - formula.jenis
+      - file.mtime

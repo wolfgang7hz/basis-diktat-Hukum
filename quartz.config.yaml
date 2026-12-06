@@ -1,0 +1,18 @@
+extends: default
+configuration:
+  pageTitle: Knowledge Basis
+  locale: id-ID
+  baseUrl: wolfgang7hz.github.io/basis-diktat-Hukum
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+    - 6_Project Notes
+    - 99_Archive
+    - 99_Templates
+    - Excalidraw
+    - "**/*.excalidraw.md"
+    - "**/*.base"
+    - Home.md
+    - 5_Atlas/PKM Syntax.md
+    - README.md
