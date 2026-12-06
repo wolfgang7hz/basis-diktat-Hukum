@@ -6,7 +6,7 @@ matkul: Teori Hukum
 course: Teori Hukum
 semester: 1 (S2)
 moc: "[[MoC Teori, Filsafat, Sosiologi, dan Politik Hukum]]"
-source: "PPT Prof. Hartini 2026, PPT Prof. Ari Hernawan 2026, PPT Prof. Agustinus Supriyanto 2024, PPT Dr. Sulastriyono 2024"
+source: "PPT Prof. Hartini 2026, catatan teman TEORI HUKUM 2026.pdf & TEOHUM.pdf, PPT Prof. Ari Hernawan 2026, PPT Prof. Agustinus Supriyanto 2024, PPT Dr. Sulastriyono 2024"
 uas: 2026-12-07
 tags:
   - kuliah/mkn
@@ -16,6 +16,7 @@ tags:
 
 > [!abstract]- Cara membaca
 > Isi catatan ini ==teks asli dari PPT dosen== (dirapikan: footer dibuang, baris yang patah disambung, bullet diseragamkan), disusun **per dosen** supaya cocok dengan lembar jawab. Kalimat yang bukan dari sumber hanya penghubung atau catatan *miring*. Singkatan dosen (yg, dgn, utk) dibiarkan seperti di slide.
+> Pembanding dari catatan teman (TEORI HUKUM 2026.pdf, TEOHUM.pdf) ditambahkan di akhir bagian A, B, dan C sebagai "Tambahan dari catatan teman", hanya poin yang belum ada di slide.
 > Versi ringkasan lama (parafrase Claude) diarsipkan di `99_Archive/Materi Teori Hukum (ringkasan lama).md`.
 >
 > Terkait: [[MoC Teori, Filsafat, Sosiologi, dan Politik Hukum]] · [[Teori Hukum]] (info matkul)
@@ -411,6 +412,72 @@ Fungsi Asas
 Sifat Instrumental Asas
 
 Klasifikasi Asas-Asas
+
+## 6. Tambahan dari catatan teman (pembanding)
+*Sumber: catatan teman "TEORI HUKUM 2026.pdf" dan "TEOHUM.pdf" (dikirim Nanda, 6 Des 2026). Hanya poin yang belum ada di slide/catatan di atas; selebihnya isi kedua catatan itu sama dengan slide Prof. Hartini. Bahasa teman dipertahankan.*
+
+#### Pengantar dan Lapisan Ilmu Hukum (TEORI HUKUM 2026)
+- Teori hukum adalah cara pandang terhadap persoalan, terhadap objek tertentu
+- Hukum Positif ada 3:
+  1. Hukum tertulis
+  2. Hukum tidak tertulis; living law; hukum adat, hukum islam
+  3. Yurisprudensi karena ada aturan hukum tertulis yang belum terjawab, diikuti secara berulang. Awalnya mengikat para pihak berperkara karena diikuti terus menerus, maka akan ada daya ikat.
+- "Barang siapa" → memberikan ada hubungan hak-kewajiban, subjek-objek
+- Ilmu hukum adalah ilmu terapan yang fungsinya memecahkan persoalan perilaku manusia
+- (Hukum positif juga mencakup keyakinan hukum masyarakat:) kebiasaan atau adat yang kemudian lahir dan diyakini; values dari budaya
+- Meta teori: ilmu yang menjadikan ilmu lain sebagai bahan kajian
+  - Filsafat hukum adalah meta teori teori hukum
+  - Filsafat hukum adalah meta teori dogmatik hukum
+
+#### Area Kajian Ilmu Hukum (TEOHUM)
+- Area kajian normatif: norma
+  - Norma hukum metayuridis
+  - Norma hukum positif
+- Area kajian empiris: nomos
+  - Pola perilaku dlm masy
+  - Perilaku hasil interaksi subjektif
+
+#### Konsep Hukum: Posisi Ilmu Hukum, Legal Reasoning (TEORI HUKUM 2026)
+- Hukum memberikan regulasi atau aturan untuk seluruh hal
+- Ketika ada konflik menautkan kewajiban tanggung jawab
+- Penalaran mengarah ke legal reasoning yang mengarah pada decision atau putusan
+- Legal reasoning dikatakan Judiciary Reasoning yang sifatnya peradilan karena banyak terjadi di pengadilan
+- Adanya aturan pasti ada ratio mengapa itu terjadi
+- Ilmu hukum jawabannya di hukum positif → bisa cari di UU
+- Kalau tidak bisa ditemukan jawabannya di dogmatik atau ilmu hukum bisa dilarikan di teori hukum
+
+#### Tugas, Objek, dan Kajian Teori Hukum (TEORI HUKUM 2026)
+- Apa yang seharusnya dilakukan oleh hukum? → Hukum progresif, hukum untuk manusia
+- Objek teori hukum, asas-asas hukum: asas tidak bertentangan karena terkait hal yang sama diatur berbeda, kemudian terjadi asas yang menyelesaikannya
+- Antinomi dalam hukum: bertentangan tapi ada pada suatu hukum. Contoh: pemilihan presiden, ada asas persamaan semua sama di mata hukum, tapi apa semua orang dipilih jadi presiden, kan engga karena ada asas kewibawaan
+- Penerapan pengertian-pengertian kabur atau kaidah-kaidah kabur → Penerapan PMH
+
+#### Latihan Identifikasi: Putusan MK 46/PUU-VIII/2010 (TEORI HUKUM 2026)
+- Dikenalkan hak keperdataan terbatas untuk anak luar kawin.
+- ALK dilakukan penetapan di PA maka akan disebut anak dengan hak keperdataan terbatas
+- Disebut juga anak yang bernasab kepada ibu
+- Anak biologis dari ayah. Ada degradasi makna anak biologis yang positif jadi negatif.
+
+#### Asas Hukum (TEORI HUKUM 2026)
+- Fungsi asas hukum (tambahan):
+  - Sebagai parameter dalam suatu kasus; misal terkait dengan kewarisan → PTSL (Pendaftaran Tanah Sistematis Lengkap), kalau sporadis dana dari APBN. PTSL syaratnya pendaftar pertama kali (letter c, letter d, belum punya), ada asas kepercayaan tidak ada sengketa. PP No. 18/2021 yang menyatakan bahwa letter c dan letter d bukan bukti kepemilikan tapi hanya sebagai bukti petunjuk per 2 Feb 2026 sebagai batas maksimal pendaftaran dari kedua letter tersebut. *(cek angka tanggal dan PP-nya)*
+  - Menghidupkan sistem hukum
+  - Menghubungkan antara peraturan dan cita-cita sosial & pandangan etis masyarakat
+  - Sebagai ratio legis peraturan hukum → ratio legis untuk pembuat regulasi; ratio decidendi untuk putusan hakim
+- Arti Penting Asas Hukum
+  1. Bagi Pembentuk UU: sebagai ratio legis
+  2. Bagi Hakim: menjadi pedoman dalam penafsiran
+  3. Bagi Ilmu Pengetahuan Hukum: hasil abstraksi peraturan
+- Sifat instrumental (tambahan):
+  - Asas ga mungkin bertentangan karena abstrak. Yang bertentangan adalah norma
+  - Asas diterapkan untuk memperlunak pemberlakuan suatu aturan hukum.
+- Dimana menemukan asas?
+  1. Di peraturan hukum konkret
+  2. Disimpulkan (dari) peraturan hukum konkret
+
+#### Antinomi (TEORI HUKUM 2026)
+- Keadilan, Kepastian, Kemanfaatan Hukum → ketiganya akan ada potensi tarik menarik. Gabisa semuanya tercapai.
+
 
 # B. Prof. Ari Hernawan
 **Dosen:** Ari Hernawan (cek)
@@ -1126,6 +1193,208 @@ Klasifikasi Asas-Asas
 - Tujuan undang-undang dpt dikoreksi tetapi tdk boleh diabaikan
 - Satu pertanyaan dpt dgn berbagai jawaban/tersedia alternatif
 - Keadilan lbh diutamakan dr kepastian
+
+## 3. Tambahan dari catatan teman (pembanding)
+*Sumber: catatan teman "TEOHUM.pdf" (bagian "Penalaran Hukum - Prof Ari") dan "TEORI HUKUM 2026.pdf" (dikirim Nanda, 6 Des 2026). Ringkasan teman atas kuliah Penalaran Hukum; sebagian tumpang tindih dengan slide di B.2, tetapi rumusannya (mis. 3 kompetensi, landasan asas riil/idiil, jenis peraturan konkret, 3 kegiatan hakim) tidak ada di slide. Bahasa teman dipertahankan.*
+
+#### Catatan dosen (TEORI HUKUM 2026)
+- Praktik hukum memerlukan landasan teoritis dari ilmu hukum, ilmu hukum memerlukan material dari praktik hukum
+- Ilmu hukum bukan pengetahuan hukum, tujuan ilmu adalah pemecahan masalah bukan hanya mengetahui
+- Penemuan hukum hanya untuk memecahkan masalah hukum ketika hukumnya tidak jelas, tidak lengkap, tidak ada.
+
+#### Ringkasan Penalaran Hukum (TEOHUM)
+
+##### Konsep Dasar
+- Pentingnya penalaran hukum → menggabungkan 3 kompetensi
+  - Knowledge
+  - Know-how: keterampilan menerapkan hukum
+  - Ethical judgement: pertimbangan etis dlm mengambil keputusan
+- Tahapan penalaran hukum
+  - Menemukan fakta yg perlu diverif n dieval
+  - Menganalisis n menerapkan hukum yg relevan
+  - Menentukan pilihan yg rasional dgn mempertimbangkan kelebihan n kekurangan
+  - Mengkomunikasikan pilihan
+  - Mengimplementasikan keputusan, termasuk merancang dokumen hukum
+
+##### Penemuan Hukum
+- Membutuhkan landasan teoretis dr ilmu hukum. Ilmu hukum tdk hanya bertujuan mengetahui hukum, tp jg memecahkan masalah hukum
+- Dilakukan utk menyelesaikan persoalan ketika hukum:
+  - Tdk jelas
+  - Tdk lengkap
+  - Tdk ada (kekosongan hukum)
+- Sumbernya:
+  - Asas
+    - Landasan asas hukum
+      - Riil: berakar pd kenyataan masy
+      - Idiil: berakar pd nilai2 yg mjd pedoman hidup bersama
+    - Fungsi
+      - Mengesahkan: mjd dasar eksistensi hukum melalui rumusan pembentuk uu n hakim dan mengikat
+      - Melengkapi: menyempurnakan sistem hukum
+    - Karakteristik
+      - Umum n abstrak
+      - Membuka kemungkinan penyimpangan
+      - Bersifat dinamis n berkembang mengikuti masy
+      - Dipengaruhi oleh waktu n tempat
+      - Dpt bersifat khusus, umum, atau universal
+  - Kaidah hukum
+    - Perumusan pandangan objektif mengenai perilaku yg seharusnya dilakukan atau tdk, termasuk yg dilarang n dianjurkan
+    - Fungsi: melindungi kepentingan manusia atau kelompok
+    - Tujuan: menciptakan ketertiban masy
+    - Tugas: mengusahakan tatanan keseimbangan dlm masy
+    - Karakteristik
+      - Nilai yg terdapat dlm aturan konkret
+      - Berubah mengikuti perkembangan aturan konkret
+      - Terdapat pengecualian ketika nilai berubah, tp peraturan tetap
+  - Peraturan hukum konkret
+    - Jenis
+      - Atributif: memberi kewenangan/hak kpd subjek hukum
+      - Normatif: menciptakan kewajiban bagi subjek hukum, baik berupa perintah atau larangan
+    - Unsur2
+      - Berhubungan dgn perilaku manusia, aktif atau tdk
+      - Bersifat umum, yaitu mengatur perilaku tertentu dlm situasi tertentu
+      - Perskriptif, menentukan apa yg seharusnya dilakukan
+  - Sistem hukum
+    - Struktur menentukan sistem shg unsur2 dpt berubah tanpa memengaruhi kontinuitas sistem. Contoh aturan berubah tp sistem hukum sama
+    - Karakteristik dan fungsi
+      - Terdapat sistem terbuka (tdk hanya berpedoman pd uu) n tertutup (hanya berpedoman pd uu)
+      - Menjaga n mengusahakan keseimbangan tatanan masy
+      - Konsisten dlm menghadapi konflik
+      - Melengkapi hukum yg tdk jelas, tdk lengkap, atau tdk ada
+      - Memiliki konsep fundamental yg mjd dasar pembentukan konsep2 berikutnya
+
+##### Proses Pemecahan Masalah dan Prosedur Penemuan Hukum
+- Proses pemecahan masalah
+  - Problematika
+  - Seleksi
+  - Identifikasi
+  - Konstatasi (memastikan peristiwa tjd)
+  - Problem solving
+  - Decision making
+- Prosedur penemuan hukum oleh hakim
+  - pendahuluan/permulaan: sblm pemeriksaan di sidang. Gugatan, permohonan sita jaminan, pencabutan gugatan
+  - Penentuan: pemeriksaan di sidang. Jawab-menjawab, pembuktian, putusan. Tahap utama penemuan hukum oleh hakim.
+  - Pelaksanaan putusan/eksekusi
+- 3 kegiatan utama hakim dlm penemuan hukum
+  - Konstatasi: merumuskan n memastikan peristiwa tjd. Menemukan fakta2 yg relevan berdasarkan proses pembuktian
+  - Kualifikasi: menetapkan yg mana yg peristiwa hukum, menentukan kategori hukum sesuai fakta
+  - Konstitusi: memberi hukum atau menentukan akibat hukum
+- Peristiwa hukum yg relevan
+  - Penitng bagi hukum
+  - Dpt dicakup atau ditundukkan oleh hukum
+  - Dpt mempengaruhi penyelesaian perkara
+- Pembuktian
+  - Bertujuan memberikan kepastian mengenai kebenaran peristiwa
+  - Hasil konstatasi berupa uraian duduk perkara
+- Kualifikasi peristiwa hukum
+  - Setelah peristiwa terbukti, dilakukan pencarian hukum
+  - Peristiwa konkret hrs dikualifikasi mjd peristiwa hukum dahulu
+  - Peraturan jg hrs diseleksi berdasarkan relevansinya dgn peristiwa hukum
+
+##### Sumber Hukum dan Metode Penemuan Hukum
+- Sumber hukum
+  - Hukum dpt ditemukan melalui
+    - Puu
+    - Kebiasaan
+    - Putusan hakim
+    - Doktrin
+  - Perlu memperhatikan hierarki sumber hukum
+- Menemukan hukum dr peraturan
+  - Tersurat
+  - Tersirat: melalui pemahaman pengertian, asas, sistem
+  - Apabila terdpt persoalan
+    - Hukum tdk jelas → dilakukan penafsiran
+    - Hukum tdk ada/tdk lengkap → dilakukan argumentasi hukum
+    - Tdk terdpt pengertian hukum yg dpt digunakan → dilakukan konstruksi hukum
+- Metode penemuan hukum
+  - Analogi
+    - Peristiwa yg serupa dgn yg telah diatur dlm puu diperlakukan sama
+    - Peraturan khusus dijadikan dasar utk membentuk pengertian umum yg kemudian diterapkan thdp peristiwa lain
+    - Digunakan ketika terdpt kekosongan n terdpt kemiripan dgn peristiwa yg sdh diatur
+  - A contrario
+    - Peristiwa yg tdk diatur scr khusus dipahami berdasarkan kebalikan dr peristiwa lain yg telah diatur
+    - Titik beratnya pd ketidaksamaan kedua peristiwa
+    - Apabila suatu peristiwa diatur dan peristiwa mirip lain tdk diatur, maka thdp peristiwa kedua berlaku ketentuan sebaliknya
+  - Penyempitan hukum
+    - Dikakukan bila ruang lingkup puu terlalu luas utk diterapkan
+    - Dilakukan dgn membentuk pengecualian/penyimpangan baru dr peraturan yg bersifat umum
+  - Eksposisi
+    - Metode konstruksi hukum
+    - Digunakan utk menjelaskan kata2 hukum yg blm jelas
+
+##### Interpretasi Atau Penafsiran Hukum
+- Metode menemukan makna ketentuan hukum, terutama ketika rumusan peraturan tdk jelas atau perlu pemahaman lebih lanjut
+- Interpretasi perjanjian
+- Jenis interpretasi uu
+  - Gramatikal: menafsirkan arti n makna kata dlm konteks hukum
+  - Sistematis: menafsirkan suatu ketentuan n menghubungkan pd ketentuan hukum lain. Memahami peraturan sbg bagian dr satu kesatuan sistem hukum
+  - teleologis/sosiologis: menafsirkan peraturan berdasarkan tujuan hukum n kondisi sosial masy, memperhatikan perkembangan masy n kebutuhan keadilan
+  - futuristis/antisipatif: menafsirkan uu yg berlaku saat ini dgn berpedoman pd ruu. Hakim hrs yakin ruu tsb akan diundangkan shg dpt mengantisipasi berlakunya aturan tsb
+  - fungsional/evolutif/dinamis: menafsirkan uu sesuai perkembangan masy, teknologi, n keadaan lain. Bertujuan mewujudkan keadilan
+  - Historis: menafsir dgn memperhatikan sejarah pembentukan. Dpt menggunakan dokumen n hasil pembicaraan di dpr sblm uu dibentuk
+  - Restriktif: mempersempit arti atau ruang lingkup aturan
+  - Ekstensif: memperluas kata/ketentuan agar mencakup peristiwa yg lebih luas
+
+##### Asas Hukum dan Ketidakharmonisan Peraturan
+- Superior-inferiori: digunakan thdp aturan tdk sederajat
+- Specialis-generali: digunakan thdp aturan sederajat
+- Posterior-priori: digunakan thdp aturan sederajat
+
+##### Aliran2 Penemuan Hukum
+- Legisme
+  - Reaksi thdp ketidakpastian hukum kebiasaan
+  - Mendorong kodifikasi hukum
+  - Uu merupakan satu2nya sumber
+  - Hakim hanya bertugas menerapkan peraturan thdp peristiwa
+  - Uu hrs bersifat umum, abstrak, lengkap
+  - Berkaitan dgn trias politica (yudikatif tugasnya menerapkan puu)
+  - Hukum kebiasaan berlaku apabila ditunjuk oleh uu
+- Mazhab historis
+  - Menganggap uu tdk selalu lengkap
+  - Hukum berkembang mengikuti waktu, tempat, kesadaran hukum masy
+  - Hukum tumbuh dr kesadaran hukum masy, terutama melalui kebiasaan
+  - Kekosongan n ketidakjelasan hukum dpt dilengkapi dgn hukum kebiasaan n yuris
+  - Hukum kebiasaan adalah salah satu sumber hukum
+- Mazhab hukum konseptual (begriffjurisprudenz)
+  - Hukum dipandang sbg sistem tertutup
+  - Penyesuaian uu thdp keadaan baru dilakukan melalui pemberian pengertian/konsep hukum baru
+  - Mengembangkan asas n pengertian utk mengkaji uu
+  - Memberi peran aktif pd hakim
+  - Hakim bertumpu pd dogma n menjauhkan hukum dr faktor lain
+- Mazhab hukum kepentingan (interessenjurisprudenz)
+  - Peraturan hukum tdk dipandang hanya sbg sesuatu yg bersifat formal n logis
+  - Tujuan hukum adalah melindungi n memenuhi kepentingan atau kebutuhan hidup yg nyata
+  - Hakim hrs mempertimbangkan kepentingan yg hendak diatur/dimaksudkan oleh pembentuk uu
+  - Putusan dipengaruhi oleh berbagai kepentingan yg ada
+- Gerakan hukum bebas (freirechtbewegung)
+  - Reaksi thdp legisme
+  - Brgkt dr pandangan bahwa kodifikasi hukum tdk lengkap
+  - Hakim dpt menemukan sumber hukum lain n tdk terpaku pd uu
+  - Uu perlu diisi n dilengkapi
+  - Hakim mencari sifat khusus dr peristiwa
+  - Memberi kebebasan kpd hakim utk menemukan n menciptakan hukum
+  - Uu merupakan sarana, bukan tujuan akhir
+  - Penemuan hukum hrs berorientasi pd pemecahan masalah n perkembangan masy
+- Penemuan hukum modern
+  - Kritisk thdp positivisme hukum
+  - Titik tolak bukan sistem puu, tp permasalahan konkret di masy
+  - Problem oriented
+  - Mencari penyelesaian yg paling dpt diterima dlm praktik
+  - 1 persoalan hukum punya berbagai alternatif jawaban dr sistem hukum yg sama
+  - Mempertimbangkan seluruh faktor yg mempengaruhi putusan
+  - Putusan dpt mjd preseden bagi hub hukum di masa mendatang
+  - Mengutamakan kepentingan pencari keadilan
+  - Membutuhkan sikap arif, kreatif, inovatif
+##### Tabel Aliran Penemuan Hukum (TEOHUM)
+
+| Aliran | Pandangan utama | Peran hakim |
+| :--- | :--- | :--- |
+| Legisme | Uu satu2nya sumber hukum | Menerapkan uu |
+| Mazhab historis | Hukum tumbuh dr sejarah n masy | Memperhatikan hukum kebiasaan |
+| Begriff (konseptual) | Hukum sbg sistem tertutup berbasis konsep | Mengembangkan konsep hukum |
+| Interessen (kepentingan) | Hukum melindungi kepentingan nyata | Mempertimbangkan kepentingan |
+| Freirechtbewegung (hukum bebas) | Uu tdk lengkap n perlu dilengkapi | Bebas menemukan/menciptakan hukum |
+| Penemuan hukum modern | Penyelesaian masalah konkret masy | Mencari solusi yg paling dpt diterima |
+
 
 # C. Prof. Agustinus Supriyanto (PPT 2024)
 **Dosen:** Agustinus (cek)
@@ -2262,6 +2531,23 @@ Klasifikasi Asas-Asas
 #### Perkembangan Saat Ini
 - Criptocurrency
 - NFT (non-fundable token)
+
+## 15. Tambahan dari catatan teman (pembanding)
+*Sumber: catatan teman "TEORI HUKUM 2026.pdf" (dikirim Nanda, 6 Des 2026). Bagian ini terletak di antara materi "Konsep dan Teori" dan "L'histoire se repete" Prof. Agustinus, jadi kemungkinan dari kuliah beliau 2026 (cek). Bahasa teman dipertahankan; salah ketik hasil pindai dibetulkan.*
+
+#### Teori Hukum Kodrat
+**Pengertian**
+- Lex naturalis (hukum kodrat) menandakan bahwa ada tuntutan fundamental dalam hidup manusia qua manusia, yang menjadi nyata dalam wujudnya sebagai makhluk yang berakal (intellectus) dan berkehendak (voluntas).
+- Lex naturae adalah cara segala yang ada berjalan sesuai dengan aturan semesta alam. Manusia sebagai makhluk alam menguasai kehidupan manusia. Seperti segala makhluk hidup lainnya, manusia dalam bertindak mengikuti kecenderungan-kecenderungan jasmaniahnya, yakni ia mengikuti hukum alam.
+- Teori hukum kodrat (hukum prapositif) menuntut agar hukum yang dibuat manusia harus selalu dipertanggungjawabkan kepada kodrat manusia itu sendiri.
+- Karena itu, suatu hukum positif hanya diakui dan sejauh sesuai dengan tuntutan-tuntutan dasar martabat manusia.
+- Menurut positivisme hukum, hukum adalah hukum positif, dan meski isinya ditolak karena bertentangan dengan tuntutan dasar kemanusiaan, namun hukum itu tetap berlaku sejauh belum dinyatakan batal menurut prosedur hukum yang sah.
+- Lex naturalis tidak merupakan hasil penemuan dan penetapan manusia melainkan langsung dari kodrat manusia itu sendiri. Meskipun ia tidak dirumuskan secara jelas dalam undang-undang, namun ia tetap hadir dalam kesadaran manusia.
+
+**Aliran Hukum Kodrat Klasik Zaman Yunani**
+- Paham hukum kodrat pada mulanya dikemukakan oleh Stoa dari zaman Yunani kuno. Gagasan dasar Stoa ialah bahwa akal budi ilahi meresapi seluruh alam semesta.
+- Itu berarti, segala tatanan alamiah termasuk di dalamnya kodrat manusia mencerminkan rahasia ilahi itu. Jika paham hukum kodrat mengajarkan bahwa hiduplah sesuai dengan kodrat, maka itu berarti, hiduplah sesuai dengan tatanan ilahi alam semesta itu.
+
 
 # D. Dr. Sulastriyono (PPT 2024, pelengkap)
 **Dosen:** tidak mengajar 2026; materinya cocok dengan RPKPM minggu 11-13
